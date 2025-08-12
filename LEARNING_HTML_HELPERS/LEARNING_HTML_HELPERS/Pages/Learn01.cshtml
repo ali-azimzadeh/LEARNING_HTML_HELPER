@@ -1,0 +1,18 @@
+﻿@page
+@model LEARNING_HTML_HELPERS.Pages.Learn01Model
+@{
+}
+
+@*This html helper dose not working in razor pages*@
+
+<div>
+    @Html.ActionLink(linkText: "Click Me!",actionName: "Test")
+</div>
+
+@************************************************************************
+    کد زیر معادل کد بالا می باشد یعنی به سمت کلاینت فرستاده می شود
+************************************************************************@
+
+@*<div>
+    <a href="/Learn01?action=Test">Click Me!</a>
+</div>*@

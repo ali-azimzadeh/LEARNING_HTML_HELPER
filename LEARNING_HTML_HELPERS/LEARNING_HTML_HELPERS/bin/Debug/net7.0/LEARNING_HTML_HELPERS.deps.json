@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "LEARNING_HTML_HELPERS/1.0.0": {
+        "runtime": {
+          "LEARNING_HTML_HELPERS.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LEARNING_HTML_HELPERS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

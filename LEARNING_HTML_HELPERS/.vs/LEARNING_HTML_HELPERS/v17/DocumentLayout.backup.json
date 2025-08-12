@@ -1,0 +1,397 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn12.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn12.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\htmlhelpers\\button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\htmlhelpers\\button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn11.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn11.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn10.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn10.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn10.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn10.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn09.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn09.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn09.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn09.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn08.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn08.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn08.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn08.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn07.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn07.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn07.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn07.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn06.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn06.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn06.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn06.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn05.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn05.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn05.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn05.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn04.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn04.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn04.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn04.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn03.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn03.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn03.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn03.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn02.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn02.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn02.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn02.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|d:\\myfolder\\mylearning\\learning asp.net core courses\\_sources\\learning_html_helpers\\learning_html_helpers\\learning_html_helpers\\pages\\learn01.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9552149-ADB1-43E2-9A6A-419275166E16}|LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS.csproj|solutionrelative:learning_html_helpers\\pages\\learn01.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Learn12.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn12.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn12.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn12.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn12.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:00.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Button.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\HtmlHelpers\\Button.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\HtmlHelpers\\Button.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\HtmlHelpers\\Button.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\HtmlHelpers\\Button.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABkAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Learn11.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn11.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn11.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn11.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn11.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAAEAAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Learn10.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn10.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn10.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn10.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn10.cshtml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Learn10.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn10.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn10.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn10.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn10.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Learn09.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn09.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn09.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn09.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn09.cshtml",
+              "ViewState": "AQIAADYAAAAAAAAAAAAqwEwAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Learn08.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn08.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn08.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn08.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn08.cshtml",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADYAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Learn07.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn07.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn07.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn07.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn07.cshtml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAC0AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Models\\Student.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Models\\Student.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Models\\Student.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAowBsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Learn06.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn06.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn06.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn06.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn06.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAAAC0AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Learn05.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn05.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn05.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn05.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn05.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAqwDsAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Learn09.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn09.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn09.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn09.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn09.cshtml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAwwBAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Learn05.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn05.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn05.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn05.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn05.cshtml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAwwBMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Learn08.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn08.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn08.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn08.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn08.cshtml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAwwBMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Learn04.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn04.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn04.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn04.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn04.cshtml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAwwBMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Learn07.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn07.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn07.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn07.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn07.cshtml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAwwBMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Learn04.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn04.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn04.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn04.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn04.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABMAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Learn06.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn06.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn06.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn06.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn06.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Learn03.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn03.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn03.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn03.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn03.cshtml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAwwBMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Learn03.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn03.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn03.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn03.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn03.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Learn02.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn02.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn02.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn02.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn02.cshtml",
+              "ViewState": "AQIAAE4AAAAAAAAAAAAAAFcAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Learn02.cshtml.cs",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn02.cshtml.cs",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn02.cshtml.cs",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn02.cshtml.cs",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn02.cshtml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAewA8AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-06T10:54:01.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Learn01.cshtml",
+              "DocumentMoniker": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn01.cshtml",
+              "RelativeDocumentMoniker": "LEARNING_HTML_HELPERS\\Pages\\Learn01.cshtml",
+              "ToolTip": "D:\\MyFolder\\MyLearning\\LEARNING ASP.NET CORE COURSES\\_Sources\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\LEARNING_HTML_HELPERS\\Pages\\Learn01.cshtml",
+              "RelativeToolTip": "LEARNING_HTML_HELPERS\\Pages\\Learn01.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-06T10:54:01.707Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

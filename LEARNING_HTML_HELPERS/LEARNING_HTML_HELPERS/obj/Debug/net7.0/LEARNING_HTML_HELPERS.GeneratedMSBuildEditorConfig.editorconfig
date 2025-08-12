@@ -1,0 +1,76 @@
+is_global = true
+build_property.TargetFramework = net7.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = LEARNING_HTML_HELPERS
+build_property.RootNamespace = LEARNING_HTML_HELPERS
+build_property.ProjectDir = D:\MyFolder\MyLearning\LEARNING ASP.NET CORE COURSES\_Sources\LEARNING_HTML_HELPERS\LEARNING_HTML_HELPERS\LEARNING_HTML_HELPERS\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 7.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\MyFolder\MyLearning\LEARNING ASP.NET CORE COURSES\_Sources\LEARNING_HTML_HELPERS\LEARNING_HTML_HELPERS\LEARNING_HTML_HELPERS
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 7.0
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn01.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wMS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn02.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wMi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn03.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wMy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn04.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wNC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn05.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wNS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn06.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wNi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn07.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wNy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn08.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wOC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn09.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4wOS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn10.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4xMC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn11.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4xMS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Pages/Learn12.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGVhcm4xMi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/MyFolder/MyLearning/LEARNING ASP.NET CORE COURSES/_Sources/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/LEARNING_HTML_HELPERS/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

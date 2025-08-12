@@ -1,0 +1,116 @@
+﻿@page
+@model LEARNING_HTML_HELPERS.Pages.Learn02Model
+
+@{
+}
+
+@*<div>
+    Student Id :  @Html.TextBox("StudentId")
+</div>
+
+<br />
+
+<div>
+    Student Name : @Html.TextBox("StudentName")
+</div>
+*@
+@************************************************************************
+    کد زیر معادل کد بالا می باشد یعنی به سمت کلاینت فرستاده می شود
+************************************************************************@
+
+@*<div>
+    Student Id :  <input id="StudentId" name="StudentId" type="text" value="" />
+</div>
+
+<br />
+
+<div>
+    Student Name : <input id="StudentName" name="StudentName" type="text" value="" />
+</div>*@
+
+
+@************************************************************************
+
+***********************************************************************
+
+***********************************************************************
+
+************************************************************************@
+
+@*Send data from view to back-end by get method*@
+
+@*<form>
+    <div>
+        Student Id :  @Html.TextBoxFor(current => current.Student.StudentId)
+    </div>
+    <br />
+    <div>
+        Student Name :  @Html.TextBoxFor(current => current.Student.StudentName)
+    </div>
+
+    <div>
+        <input type="submit" value="Save" />
+    </div>
+</form>*@
+
+@************************************************************************
+    کد زیر معادل کد بالا می باشد یعنی به سمت کلاینت فرستاده می شود
+************************************************************************@
+
+@*<form>
+    <div>
+        Student Id :  <input data-val="true" data-val-required="The Student Id field is required." id="Student_StudentId" name="Student.StudentId" type="text" value="100" />
+    </div>
+    <br />
+    <div>
+        Student Name :  <input data-val="true" data-val-required="The Student Name field is required." id="Student_StudentName" name="Student.StudentName" type="text" value="Ali" />
+    </div>
+
+    <div>
+        <input type="submit" value="Save" />
+    </div>
+</form>*@
+
+
+@************************************************************************
+
+***********************************************************************
+
+***********************************************************************
+
+************************************************************************@
+
+@*Send data from view to back-end by post method*@
+
+@using(Html.BeginForm(method: FormMethod.Post))
+{
+    <div>
+        Student Id :  @Html.TextBoxFor(current => current.Student.StudentId)
+    </div>
+    <br />
+    <div>
+        Student Name :  @Html.TextBoxFor(current => current.Student.StudentName)
+    </div>
+    <div>
+        <input type="submit" value="Save" />
+    </div>
+}
+
+@************************************************************************
+    کد زیر معادل کد بالا می باشد یعنی به سمت کلاینت فرستاده می شود
+************************************************************************@
+
+
+@*<form action="/Learn02" method="post">
+    <div>
+        Student Id :  <input data-val="true" data-val-required="The Student Id field is required." id="Student_StudentId" name="Student.StudentId" type="text" value="0" />
+    </div>
+    <br />
+    <div>
+        Student Name :  <input data-val="true" data-val-required="The Student Name field is required." id="Student_StudentName" name="Student.StudentName" type="text" value="" />
+    </div>
+    <div>
+        <input type="submit" value="Save" />
+    </div>
+</form>
+*@

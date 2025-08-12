@@ -1,0 +1,40 @@
+﻿@page
+@model LEARNING_HTML_HELPERS.Pages.Learn03Model
+@{
+}
+
+@using (Html.BeginForm(method: FormMethod.Post))
+{
+    <div>
+        @Html.LabelFor(current => current.Student.StudentId) :
+        @Html.TextBoxFor(current => current.Student.StudentId)
+    </div>
+    <br />
+    <div>
+        @Html.LabelFor(current => current.Student.StudentName) :
+        @Html.TextBoxFor(current => current.Student.StudentName)
+    </div>
+    <div>
+        <input type="submit" value="Save" />
+    </div>
+}
+
+@************************************************************************
+    کد زیر معادل کد بالا می باشد یعنی به سمت کلاینت فرستاده می شود
+************************************************************************@
+
+
+@*<form action="/Learn03" method="post">
+    <div>
+        <label for="Student_StudentId">Student Id</label> :
+        <input data-val="true" data-val-required="The Student Id field is required." id="Student_StudentId" name="Student.StudentId" type="text" value="0" />
+    </div>
+    <br />
+    <div>
+        <label for="Student_StudentName">Student Name</label> :
+        <input data-val="true" data-val-required="The Student Name field is required." id="Student_StudentName" name="Student.StudentName" type="text" value="" />
+    </div>
+    <div>
+        <input type="submit" value="Save" />
+    </div>
+</form>*@

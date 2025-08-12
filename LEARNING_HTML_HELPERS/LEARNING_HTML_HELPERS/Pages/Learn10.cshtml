@@ -1,0 +1,131 @@
+﻿@page
+@model LEARNING_HTML_HELPERS.Pages.Learn10Model
+@using LEARNING_HTML_HELPERS.Models;
+@{
+}
+
+<html>
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        @using (Html.BeginForm(method: FormMethod.Post))
+        {
+            <div>
+                @Html.LabelFor(current => current.Student.StudentId) :
+                @Html.DisplayFor(current => current.Student.StudentId)
+            </div>
+
+            <br />
+
+            <div>
+                @Html.LabelFor(current => current.Student.StudentName) :
+                @Html.DisplayFor(current => current.Student.StudentName)
+            </div>
+
+            <br />
+
+            <div>
+                @Html.LabelFor(current => current.Student.IsNewlyEnrolled):
+                @Html.DisplayFor(current => current.Student.IsNewlyEnrolled)
+            </div>
+
+            <br />
+
+            <div>
+                @Html.LabelFor(current => current.Student.Gender)
+                @Html.DisplayFor(current => current.Student.Gender)
+            </div>
+
+            <br />
+
+            <div>
+                @Html.LabelFor(current => current.Student.Age):
+                @Html.DisplayFor(current => current.Student.Age)
+            </div>
+
+            <br />
+
+            <div>
+                @Html.LabelFor(current => current.Student.Address):
+                @Html.DisplayFor(current => current.Student.Address)
+            </div>
+
+            <br />
+
+            <div>
+                @Html.LabelFor(current => current.Student.Married) :
+                @Html.DisplayFor(current => current.Student.Married,"Single")
+            </div>
+        }
+
+    </div>
+
+</body>
+</html>
+
+
+@************************************************************************
+    کد زیر معادل کد بالا می باشد یعنی به سمت کلاینت فرستاده می شود
+************************************************************************@
+
+
+@*<html>
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <form action="/Learn10" method="post">
+            <div>
+                <label for="Student_StudentId">Student Id</label> :
+                100
+            </div>
+            <br />
+            <div>
+                <label for="Student_StudentName">Student Name</label> :
+                Sara Ahmadi
+            </div>
+            <br />
+            <div>
+                <label for="Student_IsNewlyEnrolled">Is Newly Enrolled</label>:
+                <input checked="checked" class="check-box" disabled="disabled" type="checkbox" />
+            </div>
+            <br />
+            <div>
+                <label for="Student_Gender">Gender</label>
+                Female
+            </div>
+            <br />
+            <div>
+                <label for="Student_Age">Age</label>:
+                32
+            </div>
+            <br />
+            <div>
+                <label for="Student_Address">Address</label>:
+                Iran...
+            </div>
+            <br />
+            <div>
+                <label for="Student_Married">Married Status</label> :
+                Single
+            </div>
+        </form>
+    </div>
+</html>
+*@
+
+
+
+ @* public static IHtmlContent Button(this IHtmlHelper htmlHelper, string text)
+        {
+            string tag = """
+<div>
+    <input type="submit" value="Save" class="btn btn-primary" />
+</div>
+            """;
+            //return htmlHelper.Button(text);
+            return htmlHelper.Raw(tag);
+        }*@
